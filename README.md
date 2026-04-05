@@ -269,7 +269,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Author
 
 **Hashen Udara**
-- A Web Solution by Hashen
+- A Web Solution by Techverse Global
 
 ---
 
