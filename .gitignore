@@ -1,0 +1,35 @@
+# Ignore database configuration with sensitive info
+# connection.php contains credentials - adjust if needed for your setup
+
+# Common PHP ignores
+/vendor/
+/node_modules/
+*.log
+*.cache
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# XAMPP/Local server specific
+*.sock
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+/tmp/
+/temp/
+/cache/
